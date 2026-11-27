@@ -155,6 +155,23 @@ const PROFILES = {
     issuanceOffice: 'Υ.Δ.Ε.Ε. ΠΑΤΡΩΝ',
     docCode: 'GR-0000000-XXX-0009',
     photo: require('../../assets/person9photo.jpeg'),
+  },
+  person10: { // <--- 10Ο ΑΤΟΜΟ (PIN: 8888)
+    fullName: 'ΝΙΚΟΛΑΟΣ ΚΕΤΣΟΓΙΑΝ',
+    lastName: 'ΚΕΤΣΟΓΙΑΝ',
+    firstName: 'ΝΙΚΟΛΑΟΣ',
+    givenNameEn: 'NIKOLAOS',
+    surnameEn: 'KETSOGΙΑΝ',
+    idNumber: 'A04160414',
+    issueDate: '22/04/2024',
+    birthDate: '03/06/2008',
+    fatherName: 'ΑΛΕΞΑΝΔΡΟΣ',
+    fatherNameEn: 'ALEXANDROS',
+    motherName: 'ΑΙΚΑΤΕΡΙΝΗ',
+    birthPlace: 'ΠΑΤΡΑ ΑΧΑΪΑΣ',
+    issuanceOffice: 'Υ.Δ.Ε.Ε. ΠΑΤΡΩΝ',
+    docCode: 'GR-0000000-XXX-0010',
+    photo: require('../../assets/person10photo.jpeg'),
   }
 };
 
@@ -206,6 +223,9 @@ export default function Index() {
         setTimeout(() => { setScreen('wallet'); setPin(''); }, 200);
       } else if (newPin === '9999') {  // <--- PIN ΓΙΑ ΤΟ 9Ο ΑΤΟΜΟ
         setCurrentProfile(PROFILES.person9);
+        setTimeout(() => { setScreen('wallet'); setPin(''); }, 200);
+      } else if (newPin === '8888') {  // <--- PIN ΓΙΑ ΤΟ 10Ο ΑΤΟΜΟ
+        setCurrentProfile(PROFILES.person10);
         setTimeout(() => { setScreen('wallet'); setPin(''); }, 200);
       } else if (newPin.length === 4) {
         setTimeout(() => { Alert.alert('Σφάλμα', 'Λανθασμένος κωδικός PIN'); setPin(''); }, 200);
