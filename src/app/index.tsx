@@ -172,6 +172,23 @@ const PROFILES = {
     issuanceOffice: 'Υ.Δ.Ε.Ε. ΠΑΤΡΩΝ',
     docCode: 'GR-0000000-XXX-0010',
     photo: require('../../assets/person10photo.jpeg'),
+  },
+  person11: { // <--- 11Ο ΑΤΟΜΟ (PIN: 3579)
+    fullName: 'ΑΡΙΣΤΕΙΔΗΣ ΣΤΑΘΟΠΟΥΛΟΣ',
+    lastName: 'ΣΤΑΘΟΠΟΥΛΟΣ',
+    firstName: 'ΑΡΙΣΤΕΙΔΗΣ',
+    givenNameEn: 'ARISTEIDIS',
+    surnameEn: 'STATHOPOULOS',
+    idNumber: 'A0711695',
+    issueDate: '23/04/2024',
+    birthDate: '03/01/2007',
+    fatherName: 'ΠΑΝΑΓΙΩΤΗΣ',
+    fatherNameEn: 'PANAGIOTIS',
+    motherName: 'ΓΕΩΡΓΙΑ',
+    birthPlace: 'ΠΑΤΡΑ ΑΧΑΪΑΣ',
+    issuanceOffice: 'Υ.Δ.Ε.Ε. ΠΑΤΡΩΝ',
+    docCode: 'GR-0000000-XXX-0011',
+    photo: require('../../assets/person11photo.jpeg'),
   }
 };
 
@@ -226,6 +243,9 @@ export default function Index() {
         setTimeout(() => { setScreen('wallet'); setPin(''); }, 200);
       } else if (newPin === '8888') {  // <--- PIN ΓΙΑ ΤΟ 10Ο ΑΤΟΜΟ
         setCurrentProfile(PROFILES.person10);
+        setTimeout(() => { setScreen('wallet'); setPin(''); }, 200);
+      } else if (newPin === '3579') {  // <--- PIN ΓΙΑ ΤΟ 11Ο ΑΤΟΜΟ
+        setCurrentProfile(PROFILES.person11);
         setTimeout(() => { setScreen('wallet'); setPin(''); }, 200);
       } else if (newPin.length === 4) {
         setTimeout(() => { Alert.alert('Σφάλμα', 'Λανθασμένος κωδικός PIN'); setPin(''); }, 200);
