@@ -189,6 +189,40 @@ const PROFILES = {
     issuanceOffice: 'Υ.Δ.Ε.Ε. ΠΑΤΡΩΝ',
     docCode: 'GR-0000000-XXX-0011',
     photo: require('../../assets/person11photo.jpeg'),
+  },
+  person12: { // <--- 12Ο ΑΤΟΜΟ (PIN: 2468)
+    fullName: 'ΙΩΑΝΝΗΣ-ΧΡΗΣΤΟΣ ΜΑΥΡΟΥΛΗΣ',
+    lastName: 'ΜΑΥΡΟΥΛΗΣ',
+    firstName: 'ΙΩΑΝΝΗΣ-ΧΡΗΣΤΟΣ',
+    givenNameEn: 'IOANNIS-CHRISTOS',
+    surnameEn: 'MAVROULIS',
+    idNumber: 'AO317294',
+    issueDate: '09/03/2024',
+    birthDate: '03/06/2008',
+    fatherName: 'ΑΝΑΣΤΑΣΙΟΣ',
+    fatherNameEn: 'ANASTASIOS',
+    motherName: 'ΒΑΣΙΛΙΚΗ',
+    birthPlace: 'ΠΑΤΡΑ ΑΧΑΪΑΣ',
+    issuanceOffice: 'Υ.Δ.Ε.Ε. ΠΑΤΡΩΝ',
+    docCode: 'GR-0000000-XXX-0012',
+    photo: require('../../assets/person12photo.jpeg'),
+  },
+  person13: { // <--- 13Ο ΑΤΟΜΟ (PIN: 1357)
+    fullName: 'ΑΘΑΝΑΣΙΟΣ ΠΡΕΝΤΖΑΣ',
+    lastName: 'ΠΡΕΝΤΖΑΣ',
+    firstName: 'ΑΘΑΝΑΣΙΟΣ',
+    givenNameEn: 'ANASTASIOS',
+    surnameEn: 'PRENTZAS',
+    idNumber: 'A0034944',
+    issueDate: '23/09/2024',
+    birthDate: '03/04/2008',
+    fatherName: 'ΠΑΝΑΓΙΩΤΗΣ',
+    fatherNameEn: 'PANAGIOTIS',
+    motherName: 'ΚΩΝΣΤΑΝΤΙΝΑ',
+    birthPlace: 'ΠΑΤΡΑ ΑΧΑΪΑΣ',
+    issuanceOffice: 'Υ.Δ.Ε.Ε. ΠΑΤΡΩΝ',
+    docCode: 'GR-0000000-XXX-0013',
+    photo: require('../../assets/person13photo.jpeg'),
   }
 };
 
@@ -246,6 +280,12 @@ export default function Index() {
         setTimeout(() => { setScreen('wallet'); setPin(''); }, 200);
       } else if (newPin === '3579') {  // <--- PIN ΓΙΑ ΤΟ 11Ο ΑΤΟΜΟ
         setCurrentProfile(PROFILES.person11);
+        setTimeout(() => { setScreen('wallet'); setPin(''); }, 200);
+      } else if (newPin === '2468') {  // <--- PIN ΓΙΑ ΤΟ 12Ο ΑΤΟΜΟ
+        setCurrentProfile(PROFILES.person12);
+        setTimeout(() => { setScreen('wallet'); setPin(''); }, 200);
+      } else if (newPin === '1357') {  // <--- PIN ΓΙΑ ΤΟ 13Ο ΑΤΟΜΟ
+        setCurrentProfile(PROFILES.person13);
         setTimeout(() => { setScreen('wallet'); setPin(''); }, 200);
       } else if (newPin.length === 4) {
         setTimeout(() => { Alert.alert('Σφάλμα', 'Λανθασμένος κωδικός PIN'); setPin(''); }, 200);
