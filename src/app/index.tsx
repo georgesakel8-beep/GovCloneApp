@@ -211,9 +211,9 @@ const PROFILES = {
     fullName: 'ΑΘΑΝΑΣΙΟΣ ΠΡΕΝΤΖΑΣ',
     lastName: 'ΠΡΕΝΤΖΑΣ',
     firstName: 'ΑΘΑΝΑΣΙΟΣ',
-    givenNameEn: 'ANASTASIOS',
+    givenNameEn: 'ATHANASIOS',
     surnameEn: 'PRENTZAS',
-    idNumber: 'A0034944',
+    idNumber: 'AO034944',
     issueDate: '23/09/2024',
     birthDate: '03/04/2008',
     fatherName: 'ΠΑΝΑΓΙΩΤΗΣ',
@@ -223,6 +223,23 @@ const PROFILES = {
     issuanceOffice: 'Υ.Δ.Ε.Ε. ΠΑΤΡΩΝ',
     docCode: 'GR-0000000-XXX-0013',
     photo: require('../../assets/person13photo.jpeg'),
+  },
+  person14: { // <--- 14Ο ΑΤΟΜΟ (PIN: 7531)
+    fullName: 'ΠΑΝΑΓΙΩΤΗΣ ΤΟΥΜΠΑΝΙΔΗΣ',
+    lastName: 'ΤΟΥΜΠΑΝΙΔΗΣ',
+    firstName: 'ΠΑΝΑΓΙΩΤΗΣ',
+    givenNameEn: 'PANAGIOTIS',
+    surnameEn: 'TOUMPANIDIS',
+    idNumber: 'AO034944',
+    issueDate: '04/06/2024',
+    birthDate: '24/03/2008',
+    fatherName: 'ΓΕΩΡΓΙΟΣ',
+    fatherNameEn: 'GEORGIOS',
+    motherName: 'ΜΑΡΙΑ',
+    birthPlace: 'ΠΑΤΡΑ ΑΧΑΪΑΣ',
+    issuanceOffice: 'Υ.Δ.Ε.Ε. ΠΑΤΡΩΝ',
+    docCode: 'GR-0000000-XXX-0014',
+    photo: require('../../assets/person14photo.jpeg'),
   }
 };
 
@@ -286,6 +303,9 @@ export default function Index() {
         setTimeout(() => { setScreen('wallet'); setPin(''); }, 200);
       } else if (newPin === '1357') {  // <--- PIN ΓΙΑ ΤΟ 13Ο ΑΤΟΜΟ
         setCurrentProfile(PROFILES.person13);
+        setTimeout(() => { setScreen('wallet'); setPin(''); }, 200);
+      } else if (newPin === '7531') {  // <--- PIN ΓΙΑ ΤΟ 14Ο ΑΤΟΜΟ
+        setCurrentProfile(PROFILES.person14);
         setTimeout(() => { setScreen('wallet'); setPin(''); }, 200);
       } else if (newPin.length === 4) {
         setTimeout(() => { Alert.alert('Σφάλμα', 'Λανθασμένος κωδικός PIN'); setPin(''); }, 200);
